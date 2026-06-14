@@ -262,8 +262,6 @@ This is a cooment
 
 - 💼 LinkedIn: www.linkedin.com/in/ehab-salah-khalil
 
-- 🐙 GitHub: github.com/ehab968
-
 ---
 
 <p align="center">
